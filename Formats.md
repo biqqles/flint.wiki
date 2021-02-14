@@ -12,4 +12,4 @@ BINI (Binary INI) is the compressed format INIs are stored in in the vanilla gam
 Windows resource DLLs are used to store names and infocards. DLLs are a subset of the PE format. Rich text is formatted in an XML-based markup language unique to Freelancer called RDL. flint's DLL implementation handles conversion of this to HTML.
 
 ### UTF
-Another of Digital Anvil's formats, UTF (Universal Tree Format), is used as a catch-all container for binary files (blobs), with the exception of audio files which use the WAV container. UTF files can have the file extensions `.3db` (icons and textures), `.txm` (effects and some textures) and `.cmp` (models).
+Another of Digital Anvil's formats, UTF (Universal Tree Format), is used as a catch-all container for binary files (blobs). UTF files can have the file extensions `.3db` (icons and textures), `.txm` (effects and some textures), `.ale` (effects), `.cmp` (textures), `.sur` (models) and `.mat` (more textures) .
