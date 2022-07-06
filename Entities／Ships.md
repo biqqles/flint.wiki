@@ -14,6 +14,7 @@ This section describes the `Ship` entity.
 |`shield_battery_limit`|`int`                       |                                                            |
 |`steering_torque`     |`Tuple[float, float, float]`|                                                            |
 |`angular_drag`        |`Tuple[float, float, float]`|                                                            |
+|`mission_property`    |`Optional[str]`             |                                                            |
 |**Methods**           |                            |                                                            |
 |**`hull()`**          |`ShipHull`                  |This ship's hull entity                                     |
 |**`package()`**       |`ShipPackage`               |This ship's package entity                                  |
